@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prefetcher"
+version = "0.1.0"
+description = "Closed-menu Event LLM planner for self-learning predictive query caching"
+readme = "../README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+dependencies = ["httpx>=0.24.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
